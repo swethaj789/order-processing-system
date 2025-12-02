@@ -1,22 +1,9 @@
-# IntelliJ
-.idea/
-*.iml
-
-# SBT
 target/
-project/target/
-project/project/
-.metals/
-.bloop/
 .bsp/
-
-# Scala metals
-.metals/
-.bloop/
-
-# Logs
+.idea/
+*.class
 *.log
-
-# OS files
-.DS_Store
-
+.metals/
+.vscode/
+project/project/
+project/target/
